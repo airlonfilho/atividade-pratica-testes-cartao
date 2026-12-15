@@ -3,13 +3,16 @@
 // ==========================================
 
 // Informe o número do grupo:
-const grupo = 'GRUPO XX';
+const grupo = 'GRUPO 05';
 
 // Informe os nomes completos dos integrantes:
 const integrantes = [
-  'Nome completo do aluno 1',
-  'Nome completo do aluno 2',
-  'Nome completo do aluno 3'
+  'Antonio Airlon da Silva Filho - 2025016882',
+  'Antonio Lucas da Costa Pereira - 2025019042',
+  'Everton Lucas Fernandes - 2025017020',
+  'Felipe Alves Bezerra Neto - 2025017048',
+  'Joenio Borges de Araújo - 2025017084',
+  'Rubens Paulo Rodrigues Parente - 2025017262'
 ];
 
 console.log(`Executando testes do ${grupo}`);
