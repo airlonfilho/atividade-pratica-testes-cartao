@@ -99,12 +99,12 @@ npm test -- --coverage
 
 ## 5. Identificação do grupo
 
-| 'Antonio Airlon da Silva Filho - 2025016882' |
-| 'Antonio Lucas da Costa Pereira - 2025019042' |
-| 'Everton Lucas Fernandes - 2025017020' |
-| 'Felipe Alves Bezerra Neto - 2025017048' |
-| 'Joenio Borges de Araújo - 2025017084' |
-| 'Rubens Paulo Rodrigues Parente - 2025017262' |
+| Integrante | Matrícula |
+|---|---:|
+| Antonio Airlon da Silva Filho | 2025016882 |
+| Antonio Lucas da Costa Pereira | 2025019042 |
+| Everton Lucas Fernandes | 2025017020 |
+| Felipe Alves Bezerra Neto | 2025017048 |
+| Joenio Borges de Araújo | 2025017084 |
+| Rubens Paulo Rodrigues Parente | 2025017262 |
 
-
-**Observação:** a avaliação não considerará apenas a quantidade de testes ou o percentual de cobertura, mas também a qualidade das verificações e a correta utilização dos recursos de teste automatizado.
