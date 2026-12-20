@@ -99,49 +99,12 @@ npm test -- --coverage
 
 ## 5. Identificação do grupo
 
-Cada equipe deverá preencher obrigatoriamente o bloco de identificação no início do arquivo `tests/solicitaCartao.test.js`.
+'Antonio Airlon da Silva Filho - 2025016882',
+'Antonio Lucas da Costa Pereira - 2025019042',
+'Everton Lucas Fernandes - 2025017020',
+'Felipe Alves Bezerra Neto - 2025017048',
+'Joenio Borges de Araújo - 2025017084',
+'Rubens Paulo Rodrigues Parente - 2025017262'
 
-- Substitua `GRUPO XX` pelo número de identificação do grupo.
-- Informe os nomes completos de todos os integrantes da equipe.
-- Não remova o bloco de identificação nem altere os nomes das variáveis.
-
-Exemplo de preenchimento:
-
-```javascript
-// ==========================================
-// IDENTIFICAÇÃO DO GRUPO
-// ==========================================
-
-// Informe o número do grupo:
-const grupo = 'GRUPO 03'
-
-// Informe os nomes completos dos integrantes:
-const integrantes = [
-  'João da Silva',
-  'Maria Oliveira',
-  'Pedro Santos'
-]
-
-console.log(`Executando testes do ${grupo}`)
-console.log(`Integrantes: ${integrantes.join(', ')}`)
-```
-
-**Atenção:** os dados de identificação devem corresponder aos integrantes que efetivamente participaram da atividade. Todos os membros da equipe devem ser identificados.
-
-## 6. Entrega e avaliação
-
-A entrega será realizada por meio do repositório GitHub disponibilizado para a atividade.
-
-| Critério | Requisito |
-|---|---|
-| Identificação | Grupo e integrantes informados |
-| Testes funcionais | Todos os cenários obrigatórios contemplados |
-| Jest e Mock | Utilização correta dos recursos |
-| Cobertura | Mínimo de 90% em cada indicador |
-| Prettier | Código formatado corretamente |
-
-**Data limite:** 20/12/2026, às 23h59.
-
-A entrega deverá ser realizada pelo envio do link do repositório GitHub no Moodle.
 
 **Observação:** a avaliação não considerará apenas a quantidade de testes ou o percentual de cobertura, mas também a qualidade das verificações e a correta utilização dos recursos de teste automatizado.
